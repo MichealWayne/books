@@ -309,6 +309,7 @@
 - Microsoft《Generative AI for Beginners》（在线电子版）：[https://microsoft.github.io/generative-ai-for-beginners/](https://microsoft.github.io/generative-ai-for-beginners/)
 - Microsoft《AI Agents for Beginners》（在线电子版）：[https://microsoft.github.io/ai-agents-for-beginners/](https://microsoft.github.io/ai-agents-for-beginners/)
 - Microsoft《Machine Learning for Beginners》（在线电子版）：[https://microsoft.github.io/ML-For-Beginners/](https://microsoft.github.io/ML-For-Beginners/)
+- Claude Code Handbook（全英文，在线电子版）：[https://learninpublic.org/the-coding-career-handbook.pdf](https://learninpublic.org/the-coding-career-handbook.pdf)
 - Cursor AI基础入门《Cursor Learn》（在线电子版）：[https://cursor.com/cn/learn/how-ai-models-work](https://cursor.com/cn/learn/how-ai-models-work)
 - 学习提示（Learning Prompt，在线电子版）：[https://learningprompt.wiki/](https://learningprompt.wiki/)
 - 智能体软件工程（可下载中英版pdf）：[https://agenticse-book.github.io/?utm_source=chatgpt.com&lang=zh](https://agenticse-book.github.io/?utm_source=chatgpt.com&lang=zh)
@@ -319,6 +320,7 @@
 - 生成式人工智能学习手册（全英文，在线电子版）：[https://genai-handbook.github.io/](https://genai-handbook.github.io/)
 - 全栈DS/DA养成手册（在线电子版）：[https://jace-yang.github.io/Full-Stack_Data-Analyst/intro.html](https://jace-yang.github.io/Full-Stack_Data-Analyst/intro.html)
 - 面向开发者的LLM入门课程。百度网盘：[https://pan.baidu.com/s/1fhFW63_jLgx6ZtM_w3i44w](https://pan.baidu.com/s/1fhFW63_jLgx6ZtM_w3i44w?pwd=ck92)，提取码 ck92
+- Harness Study：AI Agent 工程实践（中英双文，可下载pdf）：[https://github.com/li2092/harness-study/](https://github.com/li2092/harness-study/)
 - Harness Engineering橙皮书（pdf下载，中英双语）：[https://github.com/alchaincyf/harness-engineering-orange-book/tree/main#downloads](https://github.com/alchaincyf/harness-engineering-orange-book/tree/main#downloads)
 - Loop Engineering橙皮书（pdf下载，中英双语）：[https://github.com/alchaincyf/loop-engineering-orange-book#download](https://github.com/alchaincyf/loop-engineering-orange-book#download)
 - Hermes Agent橙皮书：从入门到精通（在线电子版）[https://github.com/alchaincyf/hermes-agent-orange-book](https://github.com/alchaincyf/hermes-agent-orange-book)
@@ -358,6 +360,7 @@
 
 - 游戏引擎 浅入浅出（Learning Prompt，在线电子版）：[https://www.thisisgame.com.cn/tutorial?book=cpp-game-engine-book&lang=zh&md=Introduction.md](https://www.thisisgame.com.cn/tutorial?book=cpp-game-engine-book&lang=zh&md=Introduction.md)
 - AI编程蓝皮书（在线飞书文档）：[https://superhuang.feishu.cn/wiki/CBBPwvgEuicVhFkx0s7cPmhpn4e](https://superhuang.feishu.cn/wiki/CBBPwvgEuicVhFkx0s7cPmhpn4e)
+- The Coding Career Handbook（全英文）：[https://learninpublic.org/the-coding-career-handbook.pdf](https://learninpublic.org/the-coding-career-handbook.pdf)
 - Easy Vibe（在线电子版），vibecoding高质量的教程：[https://datawhalechina.github.io/easy-vibe/zh-cn/](https://datawhalechina.github.io/easy-vibe/zh-cn/)
 
 ---
